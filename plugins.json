@@ -41,24 +41,25 @@
         "name": "FStreamzzProvider"
     },
     {
-        "iconUrl": "https://wiflix.bio/favicon.ico",
+        "iconUrl": "https://fs16.lol/favicon-96x96.png",
+        "fileHash": "sha256-1232a0793acc43a8001b0c948c740dd3dbb533c9a684ca667553cd43cc5574d9",
         "apiVersion": 1,
-        "repositoryUrl": "https://codeberg.org/zzikozz/zzArabicRepo",
-        "fileSize": 26169,
+        "repositoryUrl": "https://github.com/zzikozz/test",
+        "fileSize": 38220,
         "status": 1,
         "language": "fr",
         "authors": [
-            "Eddy"
+            "streamflix-reborn2"
         ],
         "tvTypes": [
-            "TvSeries",
-            "Movie"
+            "Movie",
+            "TvSeries"
         ],
-        "version": 4,
-        "internalName": "FrenchStreamProvider",
-        "description": "WIFLIX, le site gr\u00e2ce auquel vous allez pouvoir regarder vos films et s\u00e9ries pr\u00e9f\u00e9r\u00e9es",
+        "version": 5,
+        "internalName": "FrenchStream",
+        "description": "FrenchStream (fs16.lol) : films & s\u00e9ries en streaming VF/VOSTFR. CloudStream extension.",
         "url": "https://github.com/zzikozz/test/raw/refs/heads/main/FrenchStreamProvider.cs3",
-        "name": "FrenchStreamProvider"
+        "name": "FrenchStream"
     },
     {
         "iconUrl": "https://wiflix.bio/favicon.ico",
