@@ -1,23 +1,24 @@
 [
     {
-        "iconUrl": "https://wiflix.bio/favicon.ico",
+        "iconUrl": "https://flemmix.bio/templates/flemmixnew/images/favicon.png",
+        "fileHash": "sha256-0dfb1d176f7865c56bfa95e3330e70b24d8a606778776b5ec762e3383cf7587d",
         "apiVersion": 1,
-        "repositoryUrl": "https://codeberg.org/zzikozz/zzArabicRepo",
-        "fileSize": 26169,
+        "repositoryUrl": "https://github.com/zzikozz/test",
+        "fileSize": 40775,
         "status": 1,
         "language": "fr",
         "authors": [
-            "Eddy"
+            "streamflix-reborn2"
         ],
         "tvTypes": [
-            "TvSeries",
-            "Movie"
+            "Movie",
+            "TvSeries"
         ],
-        "version": 4,
-        "internalName": "WiflixProvider",
-        "description": "WIFLIX, le site gr\u00e2ce auquel vous allez pouvoir regarder vos films et s\u00e9ries pr\u00e9f\u00e9r\u00e9es",
+        "version": 5,
+        "internalName": "Wiflix",
+        "description": "Wiflix (flemmix.bio) : films & s\u00e9ries en streaming VF/VOSTFR. CloudStream extension.",
         "url": "https://github.com/zzikozz/test/raw/refs/heads/main/WiflixProvider.cs3",
-        "name": "WiflixProvider"
+        "name": "Wiflix"
     },
     {
         "iconUrl": "https://wiflix.bio/favicon.ico",
@@ -58,8 +59,7 @@
         "description": "WIFLIX, le site gr\u00e2ce auquel vous allez pouvoir regarder vos films et s\u00e9ries pr\u00e9f\u00e9r\u00e9es",
         "url": "https://github.com/zzikozz/test/raw/refs/heads/main/FrenchStreamProvider.cs3",
         "name": "FrenchStreamProvider"
-    }
-    ,
+    },
     {
         "iconUrl": "https://wiflix.bio/favicon.ico",
         "apiVersion": 1,
@@ -81,63 +81,63 @@
         "name": "ExampleProvider"
     },
     {
-    "iconUrl": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://monstream.blue/&size=256",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/zzikozz/frenchCS/",
-    "fileSize": 12000,
-    "status": 1,
-    "language": "fr",
-    "authors": [
-        "zzikozz"
-    ],
-    "tvTypes": [
-        "TvSeries",
-        "Movie"
-    ],
-    "version": 1,
-    "internalName": "MonStreamProvider",
-    "description": "MonStream - site exclusif de streaming Francophone où 95% de films et series en streaming sont dispo en qualité HD, en VF et VOSTFR et gratuitement.",
-    "url": "https://github.com/zzikozz/test/raw/refs/heads/main/MonStreamProvider.cs3",
-    "name": "MonStreamProvider"
-},
+        "iconUrl": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://monstream.blue/&size=256",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/zzikozz/frenchCS/",
+        "fileSize": 12000,
+        "status": 1,
+        "language": "fr",
+        "authors": [
+            "zzikozz"
+        ],
+        "tvTypes": [
+            "TvSeries",
+            "Movie"
+        ],
+        "version": 1,
+        "internalName": "MonStreamProvider",
+        "description": "MonStream - site exclusif de streaming Francophone o\u00f9 95% de films et series en streaming sont dispo en qualit\u00e9 HD, en VF et VOSTFR et gratuitement.",
+        "url": "https://github.com/zzikozz/test/raw/refs/heads/main/MonStreamProvider.cs3",
+        "name": "MonStreamProvider"
+    },
     {
-    "iconUrl": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://monstream.blue/&size=256",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/zzikozz/frenchCS/",
-    "fileSize": 12000,
-    "status": 1,
-    "language": "fr",
-    "authors": [
-        "zzikozz"
-    ],
-    "tvTypes": [
-        "TvSeries",
-        "Movie"
-    ],
-    "version": 1,
-    "internalName": "UnjourUnFilmProvider",
-    "description": "MonStream - site exclusif de streaming Francophone où 95% de films et series en streaming sont dispo en qualité HD, en VF et VOSTFR et gratuitement.",
-    "url": "https://github.com/zzikozz/test/raw/refs/heads/main/UnjourUnFilmProvider.cs3",
-    "name": "UnjourUnFilmProvider"
-},
+        "iconUrl": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://monstream.blue/&size=256",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/zzikozz/frenchCS/",
+        "fileSize": 12000,
+        "status": 1,
+        "language": "fr",
+        "authors": [
+            "zzikozz"
+        ],
+        "tvTypes": [
+            "TvSeries",
+            "Movie"
+        ],
+        "version": 1,
+        "internalName": "UnjourUnFilmProvider",
+        "description": "MonStream - site exclusif de streaming Francophone o\u00f9 95% de films et series en streaming sont dispo en qualit\u00e9 HD, en VF et VOSTFR et gratuitement.",
+        "url": "https://github.com/zzikozz/test/raw/refs/heads/main/UnjourUnFilmProvider.cs3",
+        "name": "UnjourUnFilmProvider"
+    },
     {
-    "iconUrl": "https://www.google.com/s2/favicons?domain=https://wookafr.org&sz=128",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/zzikozz/frenchCS",
-    "fileSize": 35874,
-    "status": 1,
-    "language": "fr",
-    "authors": [
-        "zzikozz"
-    ],
-    "tvTypes": [
-        "TvSeries",
-        "Movie"
-    ],
-    "version": 7,
-    "internalName": "WookaFRProvider",
-    "description": "WookaFR est le meilleur site de streaming gratuit. Regardez WookaFR pour voir vos films, séries, animés en illimités.",
-    "url": "https://github.com/zzikozz/test/raw/refs/heads/main/WookaFRProvider.cs3",
-    "name": "WookaFRProvider"
-}
+        "iconUrl": "https://www.google.com/s2/favicons?domain=https://wookafr.org&sz=128",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/zzikozz/frenchCS",
+        "fileSize": 35874,
+        "status": 1,
+        "language": "fr",
+        "authors": [
+            "zzikozz"
+        ],
+        "tvTypes": [
+            "TvSeries",
+            "Movie"
+        ],
+        "version": 7,
+        "internalName": "WookaFRProvider",
+        "description": "WookaFR est le meilleur site de streaming gratuit. Regardez WookaFR pour voir vos films, s\u00e9ries, anim\u00e9s en illimit\u00e9s.",
+        "url": "https://github.com/zzikozz/test/raw/refs/heads/main/WookaFRProvider.cs3",
+        "name": "WookaFRProvider"
+    }
 ]
