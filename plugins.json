@@ -143,10 +143,10 @@
     },
     {
         "iconUrl": "https://coflix.meme/wp-content/uploads/2022/10/cropped-coflix-180x180-1.png",
-        "fileHash": "sha256-7f1f7656a04446748c1044cf0a181efc257d1ec0960c04da664f44f45ff0fa8b",
+        "fileHash": "sha256-68880a8350b2201173210767fe2b823fb4a4db4bb471810c61a57504b4faac35",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/zzikozz/test",
-        "fileSize": 40180,
+        "fileSize": 46007,
         "status": 1,
         "language": "fr",
         "authors": [
@@ -157,7 +157,7 @@
             "TvSeries",
             "Anime"
         ],
-        "version": 9,
+        "version": 10,
         "internalName": "Coflix",
         "description": "Coflix (coflix.meme) : films & s\u00e9ries en streaming VF/VOSTFR. CloudStream extension.",
         "url": "https://github.com/zzikozz/test/raw/refs/heads/main/CoflixProvider.cs3",
