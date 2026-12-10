@@ -1,10 +1,10 @@
 [
     {
         "iconUrl": "https://flemmix.bio/templates/flemmixnew/images/favicon.png",
-        "fileHash": "sha256-bc2ad589e5f7a11c0aef8262a34c56edf6cffc1f1eb19474d909877f643847ce",
+        "fileHash": "sha256-ea2a3ff1c4550eab7064b1a434e6d9644505ff552dcaacfd16cfc6cba90a194e",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/zzikozz/test",
-        "fileSize": 56228,
+        "fileSize": 56701,
         "status": 1,
         "language": "fr",
         "authors": [
@@ -14,7 +14,7 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 11,
+        "version": 12,
         "internalName": "Wiflix",
         "description": "Wiflix (flemmix.bio) : films & s\u00e9ries en streaming VF/VOSTFR. CloudStream extension.",
         "url": "https://github.com/zzikozz/test/raw/refs/heads/main/WiflixProvider.cs3",
@@ -143,10 +143,10 @@
     },
     {
         "iconUrl": "https://coflix.meme/wp-content/uploads/2022/10/cropped-coflix-180x180-1.png",
-        "fileHash": "sha256-f1a6865061e16eca6e6dd8eb1e1c38896a99b38c3a5a61ef16b7e1c7a79d5b06",
+        "fileHash": "sha256-245a8be97c926ab4f24b4c500c9020017c260026bcfae81462457880677958d6",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/zzikozz/test",
-        "fileSize": 46363,
+        "fileSize": 46428,
         "status": 1,
         "language": "fr",
         "authors": [
@@ -157,7 +157,7 @@
             "TvSeries",
             "Anime"
         ],
-        "version": 12,
+        "version": 13,
         "internalName": "Coflix",
         "description": "Coflix (coflix.meme) : films & s\u00e9ries en streaming VF/VOSTFR. CloudStream extension.",
         "url": "https://github.com/zzikozz/test/raw/refs/heads/main/CoflixProvider.cs3",
