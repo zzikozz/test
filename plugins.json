@@ -102,7 +102,7 @@
         "name": "MonStreamProvider"
     },
     {
-        "iconUrl": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://monstream.blue/&size=256",
+        "iconUrl": "https://raw.githubusercontent.com/zzikozz/frenchCS/refs/heads/builds/UnJourUnFilmIcon.jpg",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/zzikozz/frenchCS/",
         "fileSize": 12000,
